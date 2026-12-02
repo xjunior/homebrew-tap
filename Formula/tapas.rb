@@ -1,28 +1,28 @@
 class Tapas < Formula
   desc "Pulls a sample out of a MySQL database into a SQL file, keeping every reference intact"
   homepage "https://github.com/xjunior/tapas"
-  version "1.3.0"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/xjunior/tapas/releases/download/v1.3.0/tapas-v1.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f787d2dd28179f2ac07ae6db08fbc1eb1f93b074fd519b7a41d6160582167a4e"
+      url "https://github.com/xjunior/tapas/releases/download/v1.4.0/tapas-v1.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e187078f4719b110e40725447a309d876baafe7c85f3472854cac30a5261e449"
     end
     on_intel do
-      url "https://github.com/xjunior/tapas/releases/download/v1.3.0/tapas-v1.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "274bb6a72f71b2e2e62b4f7b8272f23ed8a3614ac3766da948b175d8b6475d22"
+      url "https://github.com/xjunior/tapas/releases/download/v1.4.0/tapas-v1.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "27a4688558ecdc2c376d98e16037209bc2bd7ef7eed2eeebc4f06275e6fd056a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/xjunior/tapas/releases/download/v1.3.0/tapas-v1.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c8af786277ed6c4ee620aed77e9ce4c13075de9165a0cc54c9b6557b301bf5d8"
+      url "https://github.com/xjunior/tapas/releases/download/v1.4.0/tapas-v1.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "86b2dd061741b1bc2ad43626ceba4a888b0342447b2cf6ffe68c946a8cfa0068"
     end
     on_intel do
-      url "https://github.com/xjunior/tapas/releases/download/v1.3.0/tapas-v1.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b1a7d291f661565848205de8eaba367cc1ff2a21bad78e4af6affcf3d94e9853"
+      url "https://github.com/xjunior/tapas/releases/download/v1.4.0/tapas-v1.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c5dfc2ad1e8dd4dc1947eeecfde6954d4cd6d3b272aead3d4f2d2e5ac8609f83"
     end
   end
 
